@@ -157,3 +157,11 @@ Where:
 - `w_i` are the weights
 - `bias` is the bias term
 - `activation_function` transforms the weighted sum
+
+
+
+
+
+
+
+
