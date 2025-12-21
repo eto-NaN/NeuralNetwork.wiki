@@ -65,7 +65,7 @@ Creates a layer from a configuration string.
 
 #### `new_random(nb_perceptron: u32, nb_weight: u32, w_range: &(f64, f64), b_range: &(f64, f64)) -> Layer`
 
-Creates a layer with randomly initialized neurons using ReLU activation.
+Creates a layer with randomly initialized neurons using "relu" activation.
 
 **Parameters**:
 - `nb_perceptron`: Number of neurons in the layer
@@ -73,7 +73,7 @@ Creates a layer with randomly initialized neurons using ReLU activation.
 - `w_range`: Weight range (min, max)
 - `b_range`: Bias range (min, max)
 
-**Returns**: Layer with random neurons and ReLU activation
+**Returns**: Layer with random neurons and "relu" activation
 
 ---
 
