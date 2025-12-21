@@ -1,6 +1,6 @@
 # Perceptron Documentation
 
-<img width="1353" height="466" alt="image" src="https://github.com/user-attachments/assets/0b7bfdb4-c50a-4f72-9847-ec03c8c6fa41" />
+<img width="1353" height="300" alt="image" src="https://github.com/user-attachments/assets/0b7bfdb4-c50a-4f72-9847-ec03c8c6fa41" />
 
 ## Overview
 
