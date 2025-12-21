@@ -1,6 +1,6 @@
 # Network Documentation
 
-<img width="2056" height="600" alt="image" src="https://github.com/user-attachments/assets/42780cde-78f4-4ac5-ac1b-4357b63622cc" />
+<img width="2056" height="400" alt="image" src="https://github.com/user-attachments/assets/42780cde-78f4-4ac5-ac1b-4357b63622cc" />
 
 
 ## Overview
