@@ -1,6 +1,6 @@
 # Layer Documentation
 
-<img width="1458" height="938" alt="image" src="https://github.com/user-attachments/assets/248ff761-5275-44aa-b6d4-244647096fc3" />
+<img width="1458" height="600" alt="image" src="https://github.com/user-attachments/assets/248ff761-5275-44aa-b6d4-244647096fc3" />
 
 
 ## Overview
