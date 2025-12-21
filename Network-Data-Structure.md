@@ -1,5 +1,8 @@
 # Network Documentation
 
+<img width="2056" height="600" alt="image" src="https://github.com/user-attachments/assets/42780cde-78f4-4ac5-ac1b-4357b63622cc" />
+
+
 ## Overview
 
 The `Network` struct represents a complete neural network composed of multiple layers. It manages the full forward and backward propagation through all layers, supports various training methods including batch training with softmax and cross-entropy loss, and provides utilities for saving/loading and debugging.
