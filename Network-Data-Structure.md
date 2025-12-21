@@ -40,7 +40,7 @@ Creates a network from a configuration string.
 
 ### `new_random(nb_input: u32, nb_perceptron: Vec<u32>, w_range: (f64, f64), b_range: (f64, f64)) -> Network`
 
-Creates a network with randomly initialized layers using ReLU activation.
+Creates a network with randomly initialized layers using "relu" activation.
 
 **Parameters**:
 - `nb_input`: Number of input features
@@ -69,7 +69,7 @@ Creates a network with random initialization and a custom output layer activatio
 - `b_range`: Bias range
 - `output_activation`: Activation function for the output layer (e.g., "sigmoid", "linear")
 
-**Returns**: Network with ReLU hidden layers and custom output activation
+**Returns**: Network with "relu" hidden layers and custom output activation
 
 ---
 
@@ -81,11 +81,11 @@ Creates a network using He initialization with dropout support.
 - `nb_input`: Number of input features
 - `nb_perceptron`: Vector specifying neurons per layer
 - `dropout_rates`: Dropout rate for each layer (0.0 = no dropout)
-- `output_activation`: Activation for output layer (hidden layers use ReLU)
+- `output_activation`: Activation for output layer (hidden layers use "relu")
 
 **Returns**: Network with He-initialized weights and configured dropout
 
-**Note**: This is the recommended initialization method for deep networks with ReLU activations
+**Note**: This is the recommended initialization method for deep networks with "relu" activations
 
 ---
 
@@ -372,7 +372,7 @@ println!("Total parameters: {}", params);
 ## Training Strategy Recommendations
 
 ### Initialization
-- Use `new_random_he()` for deep networks with ReLU
+- Use `new_random_he()` for deep networks with "relu"
 - Use He initialization for better gradient flow
 
 ### Dropout
