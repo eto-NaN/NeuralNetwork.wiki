@@ -359,6 +359,8 @@ Epoch 319: val_acc=61.43%, val_loss=0.861949
 | **my_torch_network** ✅ | **83.41%** | **70.26%** ✅ | **70.26%** ✅ | **64.63%** | **60-63%** | **BEST** |
 | **large_network** | 83.52% | 69.63% | 69.63% | - | - | No improvement |
 
+<img width="707" height="398" alt="image" src="https://github.com/user-attachments/assets/7a96eda0-0910-449f-90a0-068fec99bd62" />
+
 ### 5.2 Best Network - my_torch_network.nn
 
 **Final Metrics:**
