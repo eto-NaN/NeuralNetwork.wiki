@@ -1,5 +1,8 @@
 # Layer Documentation
 
+<img width="1458" height="938" alt="image" src="https://github.com/user-attachments/assets/248ff761-5275-44aa-b6d4-244647096fc3" />
+
+
 ## Overview
 
 The `Layer` struct represents a layer of neurons (perceptrons) in a neural network. It manages multiple perceptrons that process the same input in parallel and supports features like dropout regularization for training.
