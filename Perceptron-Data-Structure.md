@@ -1,5 +1,7 @@
 # Perceptron Documentation
 
+<img width="1353" height="466" alt="image" src="https://github.com/user-attachments/assets/0b7bfdb4-c50a-4f72-9847-ec03c8c6fa41" />
+
 ## Overview
 
 The `Perceptron` struct represents a single artificial neuron in a neural network. It computes a weighted sum of its inputs, adds a bias term, and applies an activation function to produce an output.
